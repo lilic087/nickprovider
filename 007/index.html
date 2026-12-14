@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NickProvider — Find your name</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+<main>
+  <div class="orb" aria-hidden="true"></div>
+  <header>
+    <h1>Nick<span>/</span>Provider</h1>
+    <small>NAME STUDIO / 04</small>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">YOUR NEXT NICKNAME</div>
+    <div class="display">
+      <h2 id="nick" aria-live="polite">Press generate.</h2>
+    </div>
+    <div class="actions">
+      <button id="generate" class="primary">Generate <small>SPACE ↗</small></button>
+      <button id="copy" disabled>Copy</button>
+      <button id="save" aria-label="Save nickname" aria-pressed="false" disabled>☆</button>
+    </div>
+  </section>
+
+  <section class="history">
+    <div class="bar">
+      <div class="tabs">
+        <button id="historyTab" class="active" aria-pressed="true">History</button>
+        <button id="savedTab" aria-pressed="false">Saved <span id="total">0</span></button>
+      </div>
+      <button id="clear" class="plain">Clear history</button>
+    </div>
+    <div id="records"></div>
+  </section>
+
+  <section class="settings">
+    <div class="eyebrow">CHOOSE A STYLE</div>
+    <div id="styles" class="styles"></div>
+    <div class="options">
+      <label>Words <select id="length"><option>1</option><option selected>2</option><option>3</option></select></label>
+      <label><input id="numbers" type="checkbox"> Numbers</label>
+      <label><input id="caps" type="checkbox"> CAPS</label>
+    </div>
+    <details>
+      <summary>Use your own words</summary>
+      <input id="custom" placeholder="Nova, Echo, Sky" maxlength="200">
+      <small>Choose Mine to use these words.</small>
+    </details>
+  </section>
+  <footer>Made for your identity. <span>NP / 04</span></footer>
+  <div id="toast" role="status"></div>
+</main>
+</body>
+</html>
