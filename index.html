@@ -12,7 +12,13 @@
   <div class="orb" aria-hidden="true"></div>
   <header>
     <h1>Nick<span>/</span>Provider</h1>
-    <small>NAME STUDIO / 04</small>
+    <div class="header-tools">
+      <small>NAME STUDIO / 06</small>
+      <div class="feedback-controls" role="group" aria-label="Feedback settings">
+        <button id="sound" class="feedback" type="button" aria-label="Sound" aria-pressed="true" title="Toggle sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="waves" d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/><path class="off-mark" d="m15 9 6 6m0-6-6 6"/></svg></button>
+        <button id="haptics" class="feedback" type="button" aria-label="Vibration" aria-pressed="true" title="Toggle vibration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="4" width="8" height="16" rx="2"/><path class="waves" d="m4 7-2 3 2 4-2 3m18-10 2 3-2 4 2 3"/><path class="off-mark" d="m4 4 16 16"/></svg></button>
+      </div>
+    </div>
   </header>
 
   <section class="hero">
@@ -41,18 +47,28 @@
   <section class="settings">
     <div class="eyebrow">CHOOSE A STYLE</div>
     <div id="styles" class="styles"></div>
-    <div class="options">
-      <label>Words <select id="length"><option>1</option><option selected>2</option><option>3</option></select></label>
-      <label><input id="numbers" type="checkbox"> Numbers</label>
-      <label><input id="caps" type="checkbox"> CAPS</label>
-    </div>
+    <fieldset class="word-options">
+      <legend class="section-label">HOW MANY WORDS</legend>
+      <div class="segments">
+        <label><input type="radio" name="length" value="1"><span>1</span></label>
+        <label><input type="radio" name="length" value="2" checked><span>2</span></label>
+        <label><input type="radio" name="length" value="3"><span>3</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="format-options">
+      <legend class="section-label">FORMAT</legend>
+      <div class="format-row">
+        <label class="format-pill"><input id="numbers" type="checkbox"><span>Number</span></label>
+        <label class="format-pill"><input id="caps" type="checkbox"><span>CAPS</span></label>
+      </div>
+    </fieldset>
     <details>
       <summary>Use your own words</summary>
       <input id="custom" placeholder="Nova, Echo, Sky" maxlength="200">
       <small>Choose Mine to use these words.</small>
     </details>
   </section>
-  <footer>Made for your identity. <span>NP / 04</span></footer>
+  <footer>Made for your identity. <span>NP / 06</span></footer>
   <div id="toast" role="status"></div>
 </main>
 </body>
